@@ -20,6 +20,10 @@ git remote add origin https://github.com/Finu-call/habit.git 2>nul
 git remote set-url origin https://github.com/Finu-call/habit.git
 
 echo.
+echo Pulling latest changes from GitHub...
+git pull origin main --rebase
+
+echo.
 echo Pushing to GitHub...
 git push -u origin main
 
